@@ -1,13 +1,11 @@
 {
-  "title": "Welke EU-landen bieden de beste werkgelegenheidsvooruitzichten?",
-  "subtitle": "De toekomstige werkgelegenheidsgroei in deze landen in de periode 2022-2035 wordt geschat op 5,6%.",
+  "title": "Hoeveel melk consumeren mensen gemiddeld in de EU?",
+  "subtitle": "In 2023 bedroeg de gemiddelde jaarlijkse melkconsumptie per persoon in de EU-lidstaten 244,9 kg. Denemarken noteerde het hoogste cijfer met 496,5 kg per persoon, bijna drie keer zoveel als Cyprus, dat het laagste cijfer had met 168,2 kg.",
   "textNoteDescription": "Opmerking",
-  "textNote": "sdchdc",
+  "textNote": "De cijfers zijn gebaseerd op de FAOSTAT-voedselbalansen en vertegenwoordigen het jaarlijkse aanbod van melk en zuivelproducten in melkequivalenten, exclusief boter. Voedselverspilling door consumenten wordt niet afgetrokken, wat betekent dat de werkelijke consumptie lager kan liggen. Het gemiddelde van de EU-landen is ongewogen.",
   "textSourceDescription": "Bron",
-  "textSource": "sdcshdc",
+  "textSource": "FAOSTAT (2026)",
   "linkDataAccessDescription": "Toegang tot de gegevens",
-  "extraInfo_DE": "Duitsland versnelt uitrol van hernieuwbare energie, streeft naar 80% schone energie in 2030",
-  "extraInfo_FR": "Frans parlement keurt groot wetsvoorstel immigratiehervorming goed te midden van landelijke protesten",
   "legend1": "Geen gegevens beschikbaar",
   "tooltipExtraInfoLabel": "Klik hier"
 }
