@@ -1,13 +1,11 @@
 {
-  "title": "Cé na tíortha san AE a thairgeann na hionchais fostaíochta is fearr?",
-  "subtitle": "Meastar gur 5.6% an fás fostaíochta amach anseo sna tíortha seo in 2022-2035.",
+  "title": "Cé mhéad bainne a itheann daoine ar fud an AE?",
+  "subtitle": "Sa bhliain 2023, b'ionann an meán-tomhaltas bliantúil bainne agus 244.9 kg in aghaidh an duine ar fud bhallstáit an AE. Thaifead an Danmhairg an figiúr is airde ag 496.5 kg in aghaidh an duine, beagnach trí huaire níos mó ná an Chipir, a raibh an figiúr is ísle aici ag 168.2 kg.",
   "textNoteDescription": "Nóta",
-  "textNote": "sdchdc",
+  "textNote": "Tá na figiúirí bunaithe ar Chláir Chomhardaithe Bia FAOSTAT agus léiríonn siad soláthar bliantúil bainne agus táirgí déiríochta i gcoibhéisí bainne, gan im a áireamh. Ní dhéantar dramhaíl bia ar leibhéal an tomhaltóra a asbhaint, rud a chiallaíonn go bhféadfadh an tomhaltas iarbhír a bheith níos ísle. Níl an meán do thír an AE ualaithe.",
   "textSourceDescription": "Foinse",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Faigh rochtain ar na sonraí",
-  "extraInfo_DE": "Luathaíonn an Ghearmáin Rolladh Amach Fuinnimh In-athnuaite, Dírítear 80% ar Chumhacht Ghlan faoi 2030",
-  "extraInfo_FR": "Formheasann Parlaimint na Fraince Bille um Athchóiriú an Mhór-Imirce i measc Agóidí ar fud na tíre",
+  "textSource": "FAOSTAT (2026)",
+  "linkDataAccessDescription": "Rochtain ar na sonraí",
   "legend1": "Níl aon sonraí ar fáil",
   "tooltipExtraInfoLabel": "Cliceáil anseo"
 }
