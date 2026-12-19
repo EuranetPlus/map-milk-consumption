@@ -1,13 +1,11 @@
 {
-  "title": "Welche EU-Länder bieten die besten Beschäftigungsaussichten?",
-  "subtitle": "Das künftige Beschäftigungswachstum in diesen Ländern im Zeitraum 2022–2035 wird auf 5,6 % geschätzt.",
+  "title": "Wie viel Milch konsumieren die Menschen in der EU?",
+  "subtitle": "Im Jahr 2023 lag der durchschnittliche jährliche Milchkonsum in den EU-Mitgliedstaaten bei 244,9 kg pro Kopf. Dänemark verzeichnete mit 496,5 kg pro Person den höchsten Wert, fast dreimal so viel wie Zypern mit 168,2 kg pro Person, dem niedrigsten Wert.",
   "textNoteDescription": "Notiz",
-  "textNote": "sdchdc",
+  "textNote": "Die Zahlen basieren auf den FAOSTAT-Nahrungsmittelbilanzen und geben das jährliche Angebot an Milch und Milchprodukten in Milchäquivalenten (ohne Butter) an. Lebensmittelabfälle auf Verbraucherebene sind nicht berücksichtigt, daher kann der tatsächliche Verbrauch niedriger sein. Der EU-Länderdurchschnitt ist ungewichtet.",
   "textSourceDescription": "Quelle",
-  "textSource": "Abonnieren",
-  "linkDataAccessDescription": "Zugriff auf die Daten",
-  "extraInfo_DE": "Deutschland beschleunigt Ausbau erneuerbarer Energien und strebt bis 2030 80 % sauberen Stromanteil an",
-  "extraInfo_FR": "Französisches Parlament verabschiedet inmitten landesweiter Proteste ein umfassendes Gesetz zur Einwanderungsreform",
+  "textSource": "FAOSTAT (2026)",
+  "linkDataAccessDescription": "Greifen Sie auf die Daten zu.",
   "legend1": "Keine Daten verfügbar",
   "tooltipExtraInfoLabel": "klicken Sie hier"
 }
