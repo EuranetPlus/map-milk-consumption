@@ -1,13 +1,11 @@
 {
-  "title": "Które kraje UE oferują najlepsze perspektywy zatrudnienia?",
-  "subtitle": "Szacuje się, że przyszły wzrost zatrudnienia w tych krajach w latach 2022–2035 wyniesie 5,6%.",
+  "title": "Ile mleka spożywają ludzie w UE?",
+  "subtitle": "W 2023 roku średnie roczne spożycie mleka w państwach członkowskich UE wyniosło 244,9 kg na osobę. Dania odnotowała najwyższy wynik – 496,5 kg na osobę, prawie trzy razy więcej niż Cypr, który miał najniższy wynik – 168,2 kg.",
   "textNoteDescription": "Notatka",
-  "textNote": "sdchdc",
+  "textNote": "Dane oparte są na bilansach żywnościowych FAOSTAT i przedstawiają roczną podaż mleka i przetworów mlecznych w ekwiwalentach mleka, z wyłączeniem masła. Marnowanie żywności na poziomie konsumentów nie jest odliczane, co oznacza, że rzeczywiste spożycie może być niższe. Średnia krajowa UE jest nieważona.",
   "textSourceDescription": "Źródło",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Uzyskaj dostęp do danych",
-  "extraInfo_DE": "Niemcy przyspieszają wdrażanie energii odnawialnej, dążąc do 80% czystej energii do 2030 r.",
-  "extraInfo_FR": "Parlament francuski zatwierdza projekt ustawy o dużej reformie imigracyjnej w obliczu ogólnokrajowych protestów",
+  "textSource": "FAOSTAT (2026)",
+  "linkDataAccessDescription": "Dostęp do danych",
   "legend1": "Brak dostępnych danych",
   "tooltipExtraInfoLabel": "Kliknij tutaj"
 }
