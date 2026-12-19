@@ -1,13 +1,11 @@
 {
-  "title": "Care țări UE oferă cele mai bune perspective de angajare?",
-  "subtitle": "Creșterea viitoare a ocupării forței de muncă în aceste țări în perioada 2022-2035 este estimată la 5,6%.",
+  "title": "Cât lapte consumă oamenii în UE?",
+  "subtitle": "În 2023, consumul anual de lapte a fost în medie de 244,9 kg pe cap de locuitor în statele membre ale UE. Danemarca a înregistrat cea mai mare cifră, de 496,5 kg pe persoană, de aproape trei ori mai mare decât Cipru, care a avut cea mai mică cifră, de 168,2 kg.",
   "textNoteDescription": "Nota",
-  "textNote": "sdchdc",
+  "textNote": "Cifrele se bazează pe bilanțurile alimentare FAOSTAT și reprezintă aprovizionarea anuală cu lapte și produse lactate în echivalent lapte, excluzând untul. Risipa alimentară la nivelul consumatorilor nu este dedusă, ceea ce înseamnă că consumul real poate fi mai mic. Media pe țară a UE nu este ponderată.",
   "textSourceDescription": "Sursă",
-  "textSource": "sdcshdc",
+  "textSource": "FAOSTAT (2026)",
   "linkDataAccessDescription": "Accesați datele",
-  "extraInfo_DE": "Germania accelerează lansarea energiei regenerabile, țintește 80% energie curată până în 2030",
-  "extraInfo_FR": "Parlamentul francez aprobă un proiect de lege major de reformă a imigrației pe fondul protestelor la nivel național",
-  "legend1": "Nu există date disponibile",
+  "legend1": "Nu sunt disponibile date",
   "tooltipExtraInfoLabel": "Click aici"
 }
