@@ -1,13 +1,11 @@
 {
-  "title": "Ktoré krajiny EÚ ponúkajú najlepšie vyhliadky na zamestnanie?",
-  "subtitle": "Budúci rast zamestnanosti v týchto krajinách v rokoch 2022-2035 sa odhaduje na 5,6 %.",
+  "title": "Koľko mlieka spotrebujú ľudia v celej EÚ?",
+  "subtitle": "V roku 2023 dosiahla priemerná ročná spotreba mlieka v členských štátoch EÚ 244,9 kg na obyvateľa. Dánsko zaznamenalo najvyššiu hodnotu 496,5 kg na osobu, čo je takmer trikrát viac ako Cyprus, ktorý mal najnižšiu hodnotu 168,2 kg.",
   "textNoteDescription": "Poznámka",
-  "textNote": "sdchdc",
+  "textNote": "Údaje vychádzajú z potravinových bilancií FAOSTAT a predstavujú ročnú dodávku mlieka a mliečnych výrobkov v ekvivalentoch mlieka, okrem masla. Plytvanie potravinami na úrovni spotrebiteľov sa nezapočítava, čo znamená, že skutočná spotreba môže byť nižšia. Priemer krajín EÚ je nevážený.",
   "textSourceDescription": "Zdroj",
-  "textSource": "sdcshdc",
+  "textSource": "FAOSTAT (2026)",
   "linkDataAccessDescription": "Prístup k údajom",
-  "extraInfo_DE": "Nemecko urýchľuje zavádzanie energie z obnoviteľných zdrojov a do roku 2030 má za cieľ dosiahnuť 80 % čistej energie",
-  "extraInfo_FR": "Francúzsky parlament počas celonárodných protestov schválil návrh zákona o veľkej imigračnej reforme",
   "legend1": "Nie sú k dispozícii žiadne údaje",
   "tooltipExtraInfoLabel": "Kliknite sem"
 }
