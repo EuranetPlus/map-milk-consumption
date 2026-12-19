@@ -1,13 +1,11 @@
 {
-  "title": "Millised ELi riigid pakuvad parimaid töövõimalusi?",
-  "subtitle": "Nendes riikides on edaspidine tööhõive kasv aastatel 2022–2035 hinnanguliselt 5,6%.",
+  "title": "Kui palju piima inimesed EL-is tarbivad?",
+  "subtitle": "2023. aastal oli piima tarbimine keskmiselt 244,9 kg inimese kohta aastas ELi liikmesriikides. Taanis registreeriti kõrgeim näitaja, 496,5 kg inimese kohta, mis on peaaegu kolm korda rohkem kui Küprosel, kus see näitaja oli madalaim, 168,2 kg.",
   "textNoteDescription": "Märkus",
-  "textNote": "sdchdc",
+  "textNote": "Arvud põhinevad FAOSTATi toidubilansil ja kajastavad piima ja piimatoodete aastast pakkumist piimaekvivalendina, välja arvatud või. Tarbijate toidujäätmeid ei ole maha arvatud, mis tähendab, et tegelik tarbimine võib olla väiksem. ELi riikide keskmine on kaalumata.",
   "textSourceDescription": "Allikas",
-  "textSource": "sdcshdc",
+  "textSource": "FAOSTAT (2026)",
   "linkDataAccessDescription": "Juurdepääs andmetele",
-  "extraInfo_DE": "Saksamaa kiirendab taastuvenergia kasutuselevõttu, seab eesmärgiks 80% puhta energia kasutamise aastaks 2030",
-  "extraInfo_FR": "Prantsusmaa parlament kiitis üleriigiliste protestide taustal heaks immigratsioonireformi seaduse eelnõu",
-  "legend1": "Andmed puuduvad",
-  "tooltipExtraInfoLabel": "Klõpsake siin"
+  "legend1": "Andmed pole saadaval",
+  "tooltipExtraInfoLabel": "Kliki siia"
 }
