@@ -1,13 +1,11 @@
 {
-  "title": "Katere države EU ponujajo najboljše zaposlitvene možnosti?",
-  "subtitle": "Prihodnja rast zaposlenosti v teh državah v letih 2022–2035 je ocenjena na 5,6 %.",
+  "title": "Koliko mleka ljudje porabijo po vsej EU?",
+  "subtitle": "Leta 2023 je povprečna letna poraba mleka v državah članicah EU znašala 244,9 kg na prebivalca. Danska je zabeležila najvišjo številko, 496,5 kg na osebo, kar je skoraj trikrat več kot Ciper, ki je imel najnižjo številko, 168,2 kg.",
   "textNoteDescription": "Opomba",
-  "textNote": "sdchdc",
+  "textNote": "Številke temeljijo na prehranskih bilancah FAOSTAT in predstavljajo letno ponudbo mleka in mlečnih izdelkov v ekvivalentih mleka, brez masla. Količina odpadne hrane na ravni potrošnikov se ne odšteje, kar pomeni, da je dejanska poraba lahko nižja. Povprečje držav EU je netehtano.",
   "textSourceDescription": "Vir",
-  "textSource": "sdcshdc",
+  "textSource": "FAOSTAT (2026)",
   "linkDataAccessDescription": "Dostop do podatkov",
-  "extraInfo_DE": "Nemčija pospešuje uvedbo obnovljive energije, cilj je 80 % čiste energije do leta 2030",
-  "extraInfo_FR": "Francoski parlament je med protesti po vsej državi potrdil predlog zakona o veliki reformi priseljevanja",
-  "legend1": "Ni podatkov",
+  "legend1": "Ni na voljo podatkov",
   "tooltipExtraInfoLabel": "Kliknite tukaj"
 }
