@@ -1,13 +1,11 @@
 {
-  "title": "Quais países da UE oferecem as melhores perspectivas de emprego?",
-  "subtitle": "O crescimento futuro do emprego nesses países entre 2022 e 2035 é estimado em 5,6%.",
+  "title": "Qual a quantidade de leite consumida pelas pessoas em toda a UE?",
+  "subtitle": "Em 2023, o consumo médio anual de leite nos Estados-Membros da UE foi de 244,9 kg per capita. A Dinamarca registou o valor mais elevado, com 496,5 kg por pessoa, quase três vezes superior ao do Chipre, que apresentou o valor mais baixo, com 168,2 kg.",
   "textNoteDescription": "Observação",
-  "textNote": "SDCHDC",
+  "textNote": "Os dados são baseados nas Balanças Alimentares da FAOSTAT e representam o fornecimento anual de leite e produtos lácteos em equivalentes de leite, excluindo a manteiga. O desperdício alimentar por parte do consumidor não é deduzido, o que significa que o consumo real pode ser inferior. A média dos países da UE não é ponderada.",
   "textSourceDescription": "Fonte",
-  "textSource": "sdcshdc",
+  "textSource": "FAOSTAT (2026)",
   "linkDataAccessDescription": "Acesse os dados",
-  "extraInfo_DE": "Alemanha acelera implementação de energia renovável e tem como meta 80% de energia limpa até 2030",
-  "extraInfo_FR": "Parlamento francês aprova importante projeto de lei de reforma da imigração em meio a protestos em todo o país",
-  "legend1": "Não há dados disponíveis",
+  "legend1": "Não há dados disponíveis.",
   "tooltipExtraInfoLabel": "Clique aqui"
 }
