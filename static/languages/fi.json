@@ -1,13 +1,11 @@
 {
-  "title": "Mitkä EU-maat tarjoavat parhaat työllisyysnäkymät?",
-  "subtitle": "Näissä maissa tulevaisuudessa työllisyyden kasvun arvioidaan olevan 5,6 % vuosina 2022-2035.",
-  "textNoteDescription": "Huom",
-  "textNote": "sdchdc",
+  "title": "Kuinka paljon maitoa ihmiset kuluttavat EU:ssa?",
+  "subtitle": "Vuonna 2023 maidon vuotuinen kulutus oli keskimäärin 244,9 kg henkeä kohti EU-maissa. Tanskassa luku oli korkein, 496,5 kg henkeä kohti, lähes kolme kertaa suurempi kuin Kyproksella, jossa luku oli alhaisin, 168,2 kg.",
+  "textNoteDescription": "Huomautus",
+  "textNote": "Luvut perustuvat FAOSTATin elintarviketaseisiin ja edustavat maidon ja maitotuotteiden vuosittaista tarjontaa maitoekvivalentteina, voita lukuun ottamatta. Kuluttajatason ruokahävikkiä ei ole vähennetty, joten todellinen kulutus voi olla pienempi. EU-maiden keskiarvo on painottamaton.",
   "textSourceDescription": "Lähde",
-  "textSource": "sdcshdc",
+  "textSource": "FAOSTAT (2026)",
   "linkDataAccessDescription": "Käytä tietoja",
-  "extraInfo_DE": "Saksa nopeuttaa uusiutuvan energian käyttöönottoa ja tavoittelee 80 % puhdasta sähköä vuoteen 2030 mennessä",
-  "extraInfo_FR": "Ranskan parlamentti hyväksyi suuren maahanmuuttouudistuksen valtakunnallisten mielenosoitusten keskellä",
-  "legend1": "Tietoja ei ole saatavilla",
+  "legend1": "Ei tietoja saatavilla",
   "tooltipExtraInfoLabel": "Klikkaa tästä"
 }
