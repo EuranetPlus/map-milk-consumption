@@ -1,13 +1,11 @@
 {
-  "title": "Koje zemlje EU-a nude najbolje izglede za zapošljavanje?",
-  "subtitle": "Budući rast zaposlenosti u tim zemljama u razdoblju 2022. – 2035. procjenjuje se na 5,6%.",
+  "title": "Koliko mlijeka ljudi konzumiraju diljem EU?",
+  "subtitle": "U 2023. godini, prosječna godišnja potrošnja mlijeka iznosila je 244,9 kg po stanovniku u državama članicama EU. Danska je zabilježila najveću brojku od 496,5 kg po osobi, gotovo tri puta više od Cipra, koji je imao najnižu brojku od 168,2 kg.",
   "textNoteDescription": "Bilješka",
-  "textNote": "sdchdc",
+  "textNote": "Brojke se temelje na FAOSTAT-ovim bilancama hrane i predstavljaju godišnju opskrbu mlijekom i mliječnim proizvodima u ekvivalentima mlijeka, isključujući maslac. Otpad od hrane na razini potrošača se ne odbija, što znači da stvarna potrošnja može biti niža. Prosjek za zemlje EU nije ponderiran.",
   "textSourceDescription": "Izvor",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Pristupite podacima",
-  "extraInfo_DE": "Njemačka ubrzava uvođenje obnovljive energije, cilj je 80% čiste energije do 2030.",
-  "extraInfo_FR": "Francuski parlament odobrio veliki nacrt zakona o useljeničkoj reformi usred prosvjeda diljem zemlje",
+  "textSource": "FAOSTAT (2026.)",
+  "linkDataAccessDescription": "Pristup podacima",
   "legend1": "Nema dostupnih podataka",
   "tooltipExtraInfoLabel": "Kliknite ovdje"
 }
